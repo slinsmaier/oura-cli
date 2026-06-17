@@ -1,0 +1,6 @@
+/build/
+/oura-pp-cli
+/oura-pp-mcp
+*.db
+*.sqlite
+*.sqlite3
